@@ -76,7 +76,7 @@ Hier bereid je de telling inhoudelijk voor:
 
 VoiceTally kan hier ook automatisch weergegevens ophalen.
 
-![Metadatascherm](https://github.com/YvedD/VoiceTally/blob/main/app/src/main/images/metadatascherm.jpg)
+![Metadatascherm](https://github.com/YvedD/VoiceTally/blob/main/app/src/main/images/MetadataScherm.jpg)
 
 #### 4. TellingScherm
 Dit is het operationele hart van de app. Tijdens een telling kan je hier:
